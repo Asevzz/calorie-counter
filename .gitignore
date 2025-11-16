@@ -1,0 +1,17 @@
+# Python / Django
+__pycache__/
+*.pyc
+/backend-env/
+db.sqlite3
+
+# Node.js / React
+/frontend/node_modules/
+/frontend/build/
+.env
+npm-debug.log
+yarn-error.log
+
+# IDE / OS specific
+.vscode/
+.idea/
+.DS_Store
